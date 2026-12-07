@@ -1,0 +1,1 @@
+async function e(e,t){let n;try{n=await e.json()}catch{throw Error(t)}if(!e.ok){let e=n&&typeof n==`object`&&`error`in n?n.error:null;throw Error(typeof e==`string`&&e.trim()?e:t)}return n}export{e as demoJson};
